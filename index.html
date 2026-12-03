@@ -66,7 +66,6 @@ main{width:100%;max-width:460px}
 .seg button[aria-pressed="true"]{background:#f6eed9;color:#3a342b;box-shadow:0 1px 2px rgba(0,0,0,.35)}
 .seg.grid button{display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:9px 2px}
 .seg.grid button svg{width:11px;height:16px;flex:none}
-.logo{width:26px;height:26px;flex:none;border-radius:7px;box-shadow:0 1px 3px rgba(0,0,0,.4)}
 .row{display:flex;align-items:center;gap:10px;margin-top:12px}
 .rl{font-size:.6rem;letter-spacing:.16em;font-weight:800;text-transform:uppercase;margin:12px 0 5px 4px}
 .sw{position:relative;width:48px;height:26px;border-radius:13px;border:0;cursor:pointer;background:rgba(0,0,0,.28);box-shadow:inset 0 2px 4px rgba(0,0,0,.4);flex:none}
@@ -88,11 +87,6 @@ button{touch-action:manipulation}
   .top b{letter-spacing:.22em;font-size:.88rem}
   .top .model{display:none}
   .top{justify-content:space-between}
-}
-@media (max-width:480px){
-  .top .model{display:none}
-  .top{justify-content:space-between}
-  .top b{letter-spacing:.24em}
 }
 @media (max-width:340px){
   .mod{padding:10px 8px 12px}
@@ -116,7 +110,7 @@ button{touch-action:manipulation}
 <body>
 <main>
 <div class="chassis">
-  <div class="top"><svg class="logo" viewBox="0 0 512 512" role="img" aria-label="Accelerando logo"><defs><radialGradient id="lgbg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#2f4453"/><stop offset="1" stop-color="#121c24"/></radialGradient><linearGradient id="lgwt" x1="0" x2="1"><stop offset="0" stop-color="#a24d33"/><stop offset=".45" stop-color="#f09a78"/><stop offset="1" stop-color="#a24d33"/></linearGradient><linearGradient id="lgrod" x1="0" x2="1"><stop offset="0" stop-color="#d9cdb0"/><stop offset=".5" stop-color="#fffaea"/><stop offset="1" stop-color="#c2b690"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#lgbg)"/><path d="M146 155 A250 250 0 0 1 366 155" fill="none" stroke="#efe3c3" stroke-opacity=".3" stroke-width="9" stroke-dasharray="4 16" stroke-linecap="round"/><circle cx="146" cy="155" r="15" fill="#9db98c"/><circle cx="366" cy="155" r="15" fill="#9db98c"/><g transform="rotate(19 256 380)"><rect x="246" y="130" width="20" height="250" rx="10" fill="url(#lgrod)"/><rect x="208" y="190" width="96" height="84" rx="22" fill="url(#lgwt)" stroke="#7e3a25" stroke-width="5"/><rect x="220" y="198" width="72" height="12" rx="6" fill="#fff" opacity=".4"/></g><circle cx="256" cy="380" r="32" fill="#efe3c3" stroke="#a89c78" stroke-width="5"/><circle cx="256" cy="380" r="13" fill="#c0694a"/></svg><b>ACCELERANDO</b><span class="model">Tempo trainer</span><i class="led" id="pwr"></i></div>
+  <div class="top"><b>ACCELERANDO</b><span class="model">Tempo trainer</span><i class="led" id="pwr"></i></div>
 
   <div class="screenwrap">
   <svg id="screen" viewBox="0 0 340 200" role="button" tabindex="0" aria-label="Start metronome">
